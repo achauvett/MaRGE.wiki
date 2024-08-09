@@ -10,9 +10,17 @@ WINDOWS :
 >> **`cd path\to\your\folder`**
 
 - Use a recursive command to rename the files by removing .copy from the end: 
+
+WINDOWS : 
+
 >> **`Get-ChildItem -Recurse -Filter *.copy | ForEach-Object {`**
     **`$newName = $_.FullName -replace '\.copy$', ''`**
     **`Rename-Item -Path $_.FullName -NewName $newName`**
 **`}`**
+
+LINUX : 
+
+>>**`find . -type f -name "*.copy" -exec sh -c 'mv "" "${0%.copy}" {} \`**
+
 
 - In main.py : demo=True for the eg.

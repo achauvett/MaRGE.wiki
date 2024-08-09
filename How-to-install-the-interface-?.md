@@ -1,3 +1,5 @@
+WINDOWS : 
+
 - Download **MARGE + marcos_client + marcos_extras + marcos_server** from GITHUB and unzip them.
 
 - Put them in the same folder (eg : MARCOS MARGE)

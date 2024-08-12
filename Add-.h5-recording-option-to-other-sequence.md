@@ -10,7 +10,7 @@
 2. **Controller:** The `convert` method in the `controller_toolbar_post.py` file (add an `elif` statement). 
 
 ***
-_**SEQ file : **_
+
 
 **Example:** I want to add the ISMRMRD recording option to the SEQ_EXAMPLE sequence.
 
@@ -308,7 +308,7 @@ _**SEQ file : **_
      **Adaptation:** This section can remain the same for all sequences.
 
 ***
-_**CONTROLLER file :**_
+
 
 To add support for the new sequence and use the post-processing buttons, you need to modify the `convert` method in the `controller_toolbar_post.py` file by adding an `elif` statement for the new sequence. You can follow the existing code structure and refer to the explanations provided earlier.
 
